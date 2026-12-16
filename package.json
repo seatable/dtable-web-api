@@ -14,8 +14,13 @@
     "lib",
     "src",
     "package.json",
-    "readme.md"
+    "README.md",
+    "README.zh-CN.md"
   ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/seatable/dtable-web-api.git"
+  },
   "author": "seafile",
   "license": "ISC",
   "dependencies": {
